@@ -1,0 +1,12 @@
+# Core
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+
+# Driver identification (optional but recommended)
+# Requires cmake + dlib.  Install with:
+#   pip install cmake && pip install face-recognition
+face-recognition>=1.3.0
+
+# Audio alert on Linux (optional)
+pygame>=2.5.0

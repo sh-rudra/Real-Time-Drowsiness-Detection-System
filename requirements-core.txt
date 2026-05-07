@@ -1,0 +1,9 @@
+# Core dependencies — required to run the system
+# Install with: pip install -r requirements-core.txt
+
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+
+# Audio alert — required on Linux, auto-used on Windows/macOS via OS APIs
+pygame>=2.5.0
